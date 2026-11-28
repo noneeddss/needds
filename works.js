@@ -40,17 +40,25 @@ window.WORKS = {
     { cat: "g_talk",    role: "shot", video: "" },
   ],
 
-  // AI generation → відео (вертикальні)
+  // AI generation → відео: mp4 у media/ai/ (vN.mp4 + обкладинка vN.jpg) або посилання YouTube
   aiVideo: [
-    { video: "" },   // натуральна косметика
-    { video: "" },   // GTA 6
-    { video: "" },   // Pumpkin Spice Is Dead
-    { video: "" },
+    { video: "media/ai/v1.mp4", poster: "media/ai/v1.jpg" },
+    { video: "media/ai/v2.mp4", poster: "media/ai/v2.jpg" },
+    { video: "media/ai/v3.mp4", poster: "media/ai/v3.jpg" },
+    { video: "media/ai/v4.mp4", poster: "media/ai/v4.jpg" },
   ],
 
-  // AI generation → фото: до 18 картинок, клади в media/ai/
+  // AI generation → фото: до 9 картинок, клади в media/ai/
   // напр. "media/ai/01.jpg", "media/ai/02.jpg", ...
   aiPhoto: [
+    "media/ai/01.jpg",
+    "media/ai/02.jpg",
+    "media/ai/03.jpg",
+    "media/ai/04.jpg",
+    "media/ai/05.jpg",
+    "media/ai/06.jpg",
+    "media/ai/07.jpg",
+    "media/ai/08.jpg",
   ],
 
   // Edits (горизонтальні, свої)
