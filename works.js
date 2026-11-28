@@ -51,14 +51,15 @@ window.WORKS = {
   // AI generation → фото: до 9 картинок, клади в media/ai/
   // напр. "media/ai/01.jpg", "media/ai/02.jpg", ...
   aiPhoto: [
+    "media/ai/07.jpg",
+    "media/ai/08.jpg",
+    "media/ai/09.jpg",
     "media/ai/01.jpg",
     "media/ai/02.jpg",
     "media/ai/03.jpg",
     "media/ai/04.jpg",
     "media/ai/05.jpg",
     "media/ai/06.jpg",
-    "media/ai/07.jpg",
-    "media/ai/08.jpg",
   ],
 
   // Edits (горизонтальні, свої)
